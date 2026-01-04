@@ -1,0 +1,32 @@
+*{
+  text-align: center;
+
+
+}
+
+
+.fast{
+     background-image: url("../images/fast.jpg");
+     width: 500px ;
+     background-position: center;
+     margin: 20px 50px 20px 200px ;
+     box-shadow: -20px 20px 10px red;
+     margin-bottom: 100px;
+
+}
+.second{
+background-image: url("../images/images.jpg");
+width: 500px;
+    margin: 20px 50px 20px 200px ;
+    box-shadow: 20px -20px 10px red;
+    margin-bottom: 100px;
+}
+.therd{
+
+    background-image: url("../images/download.jpg");
+width: 500px;
+    margin: 20px 50px 20px 200px ;
+    box-shadow: -20px -20px 10px red;
+
+
+}

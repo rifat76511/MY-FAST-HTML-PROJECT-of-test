@@ -1,0 +1,16 @@
+*{
+text-align: justify;
+}
+.hand{
+      text-align: center;
+      border: 9px solid #916B53;
+}
+#heading{
+
+    text-align: center;
+    color: #537991;
+}
+ol{
+    display: inline-block;
+    text-align: center;
+}

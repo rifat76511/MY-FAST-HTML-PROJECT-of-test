@@ -1,0 +1,27 @@
+.div{
+    background-image: url("../images/fast.jpg");
+    background-repeat: repeat-x;
+    text-align: center;
+    font-size: 20px;
+
+
+
+}
+.liv{
+    background-image: url("../images/download.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+background-size: 500px;
+text-align: center;
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;font-size: 30px;
+
+
+
+}
+.hiv{
+
+    background-image: url("../images/images.jpg");
+    background-position: bottom;
+    background-size: cover;
+    font-size: 30px;
+}

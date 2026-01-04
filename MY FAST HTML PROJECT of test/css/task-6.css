@@ -1,0 +1,43 @@
+.head{
+    text-align: center;
+  background-image: url("../images/download.jpg");
+  background-repeat: no-repeat;
+  background-position: center ;
+
+}
+button{
+
+background-color: red;
+border-radius: 20px;
+
+}
+h1{
+    font-size: 50px;
+    border: 20px solid blue;
+    width: 500px;
+    margin-left: 200px;
+
+
+}
+p{
+
+font-size: 20px;
+
+
+}
+#kaka{
+    
+    visibility: hidden;
+}
+#inline{
+
+display: inline-block;
+
+}
+span{
+
+display: block;
+border: 20px solid red;
+width:200px;
+height: 300px;
+}
